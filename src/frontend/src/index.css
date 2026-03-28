@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* Page background: warm off-white #F4F1EA */
+    --background: 0.962 0.012 85;
+    --foreground: 0.22 0.02 240;
+
+    /* Cards / surfaces: white */
+    --card: 1 0 0;
+    --card-foreground: 0.22 0.02 240;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.22 0.02 240;
+
+    /* Primary = teal #1A8B87 */
+    --primary: 0.55 0.11 187;
+    --primary-foreground: 1 0 0;
+
+    --secondary: 0.96 0.008 240;
+    --secondary-foreground: 0.22 0.02 240;
+
+    --muted: 0.96 0.008 240;
+    --muted-foreground: 0.55 0.01 240;
+
+    --accent: 0.96 0.008 240;
+    --accent-foreground: 0.22 0.02 240;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 1 0 0;
+
+    /* Borders: #E6E8EC */
+    --border: 0.92 0.006 240;
+    --input: 0.92 0.006 240;
+    --ring: 0.55 0.11 187;
+
+    --chart-1: 0.55 0.11 187;
+    --chart-2: 0.35 0.09 240;
+    --chart-3: 0.646 0.222 41.116;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+
+    /* Sidebar: deep navy #0E2231 */
+    --sidebar: 0.16 0.04 225;
+    --sidebar-foreground: 1 0 0;
+    --sidebar-primary: 0.55 0.11 187;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.2 0.04 225;
+    --sidebar-accent-foreground: 1 0 0;
+    --sidebar-border: 0.22 0.03 225;
+    --sidebar-ring: 0.55 0.11 187;
+
+    /* Custom tokens */
+    --user-bubble: 0.35 0.09 240;
+    --user-bubble-foreground: 1 0 0;
+    --assistant-bubble: 0.96 0.008 240;
+    --assistant-bubble-foreground: 0.22 0.02 240;
+    --sidebar-muted: 0.73 0.02 230;
+    --teal-hover: 0.5 0.1 187;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow: hidden;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: oklch(0.22 0.03 225) transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 4px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: oklch(0.28 0.035 225);
+    border-radius: 2px;
+  }
+  .chat-scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: oklch(0.92 0.006 240) transparent;
+  }
+  .chat-scrollbar::-webkit-scrollbar {
+    width: 4px;
+  }
+  .chat-scrollbar::-webkit-scrollbar-thumb {
+    background: oklch(0.88 0.006 240);
+    border-radius: 2px;
+  }
+}
